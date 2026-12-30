@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Maison Azur</title>
+  <rect width="640" height="360" fill="#fffefa"/>
+  <circle cx="320" cy="125" r="67" fill="#193f36"/>
+  <circle cx="320" cy="125" r="54" fill="none" stroke="#f4d8a7" stroke-opacity=".8"/>
+  <text x="320" y="146" fill="#f4d8a7" font-family="Georgia,serif" font-size="61" text-anchor="middle">M</text>
+  <text x="320" y="245" fill="#193f36" font-family="Georgia,serif" font-size="43" letter-spacing="2" text-anchor="middle">Maison Azur</text>
+  <path d="M225 274h190" stroke="#c99b56" stroke-width="2"/>
+</svg>
