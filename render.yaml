@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: portfolio-warma-ahmed
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
